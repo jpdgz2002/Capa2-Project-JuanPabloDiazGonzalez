@@ -30,3 +30,26 @@ Se utiliza **Fashion-MNIST** (Zalando Research) cargado directamente vía `tf.ke
    ```bash
    git clone [https://github.com/jpdgz2002/Capa2-Project-JuanPabloDiazGonzalez.git](https://github.com/jpdgz2002/Capa2-Project-JuanPabloDiazGonzalez.git)
    cd Capa2-Project-JuanPabloDiazGonzalez
+
+
+## 6. Limitaciones
+- Fashion-MNIST es un laboratorio didáctico: imágenes pequeñas (28×28), centradas y en escala de grises.
+- Un buen resultado aquí **no garantiza** buen desempeño con fotos reales de celular (fondos, iluminación, varias prendas, etc.).
+- El score `softmax` alto no significa necesariamente que la predicción sea confiable en todos los casos.
+
+## 7. Análisis de errores (ejemplos)
+Se observaron confusiones frecuentes entre clases visualmente similares:
+- **Zapatilla ↔ Sandalia** y **Botín ↔ Sandalia**
+- **Abrigo ↔ Suéter** y **Vestido ↔ Abrigo**
+- **Camisa ↔ Camiseta/top**
+
+Estas confusiones son esperables porque las prendas comparten siluetas y texturas en resolución baja.
+
+## 8. Cómo ejecutar (completo)
+```bash
+git clone https://github.com/jpdgz2002/Capa2-Project-JuanPabloDiazGonzalez.git
+cd Capa2-Project-JuanPabloDiazGonzalez
+python -m venv .venv
+# activa el entorno (Windows o Linux/Mac según tu caso)
+pip install -r requirements.txt
+jupyter notebook EstudIA_C2_FashionMNIST_MLOps.ipynb
