@@ -1,0 +1,24 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# MLflow local (no versionar automáticamente)
+mlruns/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
