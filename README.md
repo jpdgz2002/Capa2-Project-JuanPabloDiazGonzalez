@@ -183,6 +183,10 @@ Estas confusiones pueden estar relacionadas con similitudes en la silueta, textu
 
 6. **La reproducibilidad y la organización de los artefactos son parte del desarrollo de modelos de IA.** Documentar configuraciones, métricas, versiones y resultados permite comparar experimentos y dar seguimiento al proceso de desarrollo.
 
+7. **No existe una única arquitectura óptima para todos los escenarios.** La CNN EXP-02 presentó la menor complejidad entre las arquitecturas convolucionales evaluadas, con 27.562 parámetros y un tiempo de entrenamiento de 15,45 segundos, manteniendo una exactitud de validación del 86,35 %. Por su parte, EXP-04 obtuvo el mayor desempeño predictivo, con una exactitud del 89,76 %. Esto evidencia un compromiso entre capacidad de clasificación y complejidad computacional.
+
+8. **La selección del modelo debe responder a los requisitos de la aplicación.** Si se prioriza el desempeño de clasificación, EXP-04 es la alternativa más favorable según las métricas evaluadas. Si se busca una arquitectura más compacta, EXP-02 representa una alternativa que podría resultar suficiente. Para determinar cuál es más conveniente en un entorno de despliegue, sería necesario complementar el análisis con mediciones de latencia de inferencia, consumo de memoria y recursos de hardware.
+
 En conclusión, este trabajo me permitió pasar de ejecutar un laboratorio de clasificación a diseñar y evaluar experimentos propios con redes convolucionales, entendiendo mejor la relación entre arquitectura, capacidad de aprendizaje, desempeño y costo computacional.
 
 ---
