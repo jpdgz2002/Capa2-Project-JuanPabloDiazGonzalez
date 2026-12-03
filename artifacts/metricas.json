@@ -1,8 +1,0 @@
-{
-  "modelo_seleccionado": "CNN",
-  "criterio_seleccion": "menor_val_loss",
-  "test_loss": 0.34414806962013245,
-  "test_accuracy": 0.8756999969482422,
-  "test_f1_macro": 0.875092552589733,
-  "semilla": 42
-}
