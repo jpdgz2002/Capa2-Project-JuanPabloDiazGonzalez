@@ -1,0 +1,19 @@
+{
+  "proyecto": "EstudIA C2 Sesión 5 — NLP",
+  "uso": "demostracion_docente_datos_sinteticos",
+  "fecha_ejecucion_utc": "2026-12-07T01:51:02.040849+00:00",
+  "semilla": 42,
+  "dataset_cantidad": 12,
+  "dataset_sha256": "3cdaa1dbece831c8a0d2b3604e543c11293254e315c82530cf6f11ecec822dc5",
+  "modelo_sentimiento": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+  "modelo_embedd": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "modelo_sentimiento_revision": "revision_por_defecto_del_repositorio_hf",
+  "python": "3.14.3",
+  "spacy": "3.8.18",
+  "scikit_learn": "1.9.1",
+  "transformers": "4.57.6",
+  "sentence_transformers": "5.7.0",
+  "torch": "2.15.0+cpu",
+  "metrica_accuracy_didactica": 1.0,
+  "advertencia": "12 datos sinteticos; no extrapolar a produccion"
+}

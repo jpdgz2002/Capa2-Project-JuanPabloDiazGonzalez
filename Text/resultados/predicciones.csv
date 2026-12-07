@@ -1,0 +1,13 @@
+texto,etiqueta_humana,prediccion,score,coincide
+El pedido llegó rápido y en buen estado,positive,positive,0.6586117744445801,True
+No recibí mi compra,negative,negative,0.6870308518409729,True
+El paquete fue enviado ayer,neutral,neutral,0.8228129148483276,True
+"La atención fue excelente, gracias",positive,positive,0.916961133480072,True
+El producto vino dañado,negative,negative,0.8781042695045471,True
+Su solicitud fue registrada hoy,neutral,neutral,0.8082549571990967,True
+Me solucionaron el problema enseguida,positive,positive,0.7772877812385559,True
+El servicio fue pésimo y no ayudaron,negative,negative,0.9304237961769104,True
+El envío está programado para mañana,neutral,neutral,0.8491779565811157,True
+Estoy muy contenta con mi compra,positive,positive,0.9175439476966858,True
+Nadie respondió mis mensajes,negative,negative,0.5998185276985168,True
+Se actualizó el estado del pedido,neutral,neutral,0.8488703966140747,True
